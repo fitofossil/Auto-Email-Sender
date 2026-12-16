@@ -1,0 +1,12 @@
+Assunto: Apresentação e interesse em conversar – {meu_nome}
+
+Prezados da {nome},
+
+Tudo bem? Sou {meu_nome} e admiro o trabalho da {nome}. Gostaria de me colocar à disposição e entender se há alguma demanda ou projeto em que eu possa contribuir.
+
+Caso tenham interesse, terei prazer em marcar uma conversa rápida.
+
+Obrigado pela atenção.
+
+{meu_nome}
+{meu_contato}
