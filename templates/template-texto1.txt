@@ -1,0 +1,11 @@
+Assunto: Contato profissional – {meu_nome}
+
+Olá, equipe da {nome}!
+
+Meu nome é {meu_nome}. Entrei em contato para me apresentar e saber se existe espaço para conversarmos sobre uma possível colaboração ou oportunidade na {nome}.
+
+Fico à disposição para qualquer informação adicional.
+
+Atenciosamente,
+{meu_nome}
+{meu_contato}
