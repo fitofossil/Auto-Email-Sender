@@ -1,0 +1,5 @@
+.env
+enviados.csv
+curriculos/*
+__pycache__/
+empresas.csv
